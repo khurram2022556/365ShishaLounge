@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>365 Shisha Lounge</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: black;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(black, #8b0000);
+}
+
+.logo {
+    width: 120px;
+}
+
+h1 {
+    color: red;
+    margin: 10px 0;
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px 20px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+.menu-img {
+    width: 95%;
+    max-width: 900px;
+    border-radius: 15px;
+    border: 2px solid red;
+    margin-top: 20px;
+}
+
+/* ALLERGEN */
+.allergen {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid red;
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff1a1a;
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact {
+    background: #0a0a0a;
+    padding: 30px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" class="logo">
+    <h1>365 Shisha Lounge</h1>
+    <p>The Best Shisha Experience in Town</p>
+</header>
+
+<div class="section">
+    <h2>🍽 Menu</h2>
+    <img src="menu.jpg" class="menu-img">
+</div>
+
+<div class="section">
+    <h2>⚠️ Allergen Information</h2>
+    <div class="allergen">
+        <p><b>Milk:</b> Shakes, milk teas, cream drinks</p>
+        <p><b>Nuts:</b> Pistachio, Kinder Bueno, toppings</p>
+        <p><b>Soy:</b> Chocolate syrups</p>
+        <p><b>Gluten:</b> Oreo, KitKat, biscuits</p>
+        <p><b>Sulphites:</b> Fruit syrups, juices</p>
+        <p><b>Peanuts:</b> Possible traces</p>
+        <p><b>Egg:</b> Cream toppings</p>
+        <p><b>Caffeine:</b> Tea, Coke, energy drinks</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>📲 Quick Actions</h2>
+
+    <a class="btn" href="https://wa.me/353877938130">WhatsApp Us</a>
+
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=58+Middle+Abbey+St+Dublin">Get Directions</a>
+
+    <a class="btn" href="https://www.instagram.com/365shishalounge" target="_blank">Instagram</a>
+</div>
+
+<div class="contact">
+    <h2>📞 Contact</h2>
+    <p>365 Cafe Lounge</p>
+    <p>The Management</p>
+    <p>+353 87 793 8130</p>
+    <p>shishalounge365@gmail.com</p>
+</div>
+
+</body>
+</html>
